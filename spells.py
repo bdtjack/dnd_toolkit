@@ -29,4 +29,4 @@ def print_spell_info():
 
     print("=" * 28)
 
-print_spell_info()
+print_spell_info().
